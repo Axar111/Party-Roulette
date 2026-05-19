@@ -1,0 +1,240 @@
+[
+  {
+    "id": "f1",
+    "question": "Would you rather have a nose like Pinocchio that grows when you lie OR have ears that flap like Dumbo whenever you are excited?",
+    "optionA": { "text": "Pinocchio nose", "percentage": 42 },
+    "optionB": { "text": "Dumbo ears", "percentage": 58 },
+    "category": "funny"
+  },
+  {
+    "id": "f2",
+    "question": "Would you rather always have wet socks OR always have a small pebble in your shoe?",
+    "optionA": { "text": "Wet socks", "percentage": 18 },
+    "optionB": { "text": "Pebble in shoe", "percentage": 82 },
+    "category": "funny"
+  },
+  {
+    "id": "f3",
+    "question": "Would you rather always smell like onions or always smell like sour milk?",
+    "optionA": { "text": "Onions", "percentage": 55 },
+    "optionB": { "text": "Sour milk", "percentage": 45 },
+    "category": "funny"
+  },
+  {
+    "id": "f5",
+    "question": "Would you rather have a giant thumb for a nose or have a giant nose for a thumb?",
+    "optionA": { "text": "Thumb Nose", "percentage": 42 },
+    "optionB": { "text": "Nose Thumb", "percentage": 58 },
+    "category": "funny"
+  },
+  {
+    "id": "f6",
+    "question": "Would you rather always have to wear a tuxedo to the beach or always have to wear a swimsuit to a funeral?",
+    "optionA": { "text": "Beach Tuxedo", "percentage": 65 },
+    "optionB": { "text": "Funeral Swimsuit", "percentage": 35 },
+    "category": "funny"
+  },
+  {
+    "id": "f7",
+    "question": "Would you rather have to fight 100 duck-sized horses or one horse-sized duck?",
+    "optionA": { "text": "100 Duck-Horses", "percentage": 52 },
+    "optionB": { "text": "1 Giant Duck", "percentage": 48 },
+    "category": "funny"
+  },
+  {
+    "id": "f8",
+    "question": "Would you rather sneeze glitters or burp bubbles?",
+    "optionA": { "text": "Glitters", "percentage": 60 },
+    "optionB": { "text": "Bubbles", "percentage": 40 },
+    "category": "funny"
+  },
+  {
+    "id": "f9",
+    "question": "Would you rather have your life narrated by Morgan Freeman or have it scored by Hans Zimmer?",
+    "optionA": { "text": "Narrated", "percentage": 70 },
+    "optionB": { "text": "Scored", "percentage": 30 },
+    "category": "funny"
+  },
+  {
+    "id": "f10",
+    "question": "Would you rather always feel like you have to poop but never do, or always feel like you have to pee but only a drop comes out?",
+    "optionA": { "text": "Fake Poop", "percentage": 45 },
+    "optionB": { "text": "Fake Pee", "percentage": 55 },
+    "category": "funny"
+  },
+  {
+    "id": "f11",
+    "question": "Would you rather have to wear a clown wig every time you go to the grocery store OR wear scuba fins every time you walk the dog?",
+    "optionA": { "text": "Clown Wig", "percentage": 62 },
+    "optionB": { "text": "Scuba Fins", "percentage": 38 },
+    "category": "funny"
+  },
+  {
+    "id": "f12",
+    "question": "Would you rather have your feet be the size of shoes OR your shoes be the size of your feet?",
+    "optionA": { "text": "Feet like Shoes", "percentage": 48 },
+    "optionB": { "text": "Shoes like Feet", "percentage": 52 },
+    "category": "funny"
+  },
+  {
+    "id": "f13",
+    "question": "Would you rather have a nose that grows an inch every time you tell a lie OR ears that wiggle every time you're attracted to someone?",
+    "optionA": { "text": "Lie Nose", "percentage": 35 },
+    "optionB": { "text": "Wiggle Ears", "percentage": 65 },
+    "category": "funny"
+  },
+  {
+    "id": "f14",
+    "question": "Would you rather sweat maple syrup OR have fingers that are actually baby carrots?",
+    "optionA": { "text": "Syrup Sweat", "percentage": 72 },
+    "optionB": { "text": "Carrot Fingers", "percentage": 28 },
+    "category": "funny"
+  },
+  {
+    "id": "f15",
+    "question": "Would you rather spend 24 hours in a room filled with 100 loose kittens OR 100 loose puppies?",
+    "optionA": { "text": "100 Kittens", "percentage": 40 },
+    "optionB": { "text": "100 Puppies", "percentage": 60 },
+    "category": "funny"
+  },
+  {
+    "id": "f16",
+    "question": "Would you rather have to speak only in emojis for a day OR only in TikTok trends for a day?",
+    "optionA": { "text": "Emoji Only", "percentage": 58 },
+    "optionB": { "text": "TikTok Only", "percentage": 42 },
+    "category": "funny"
+  },
+  {
+    "id": "f17",
+    "question": "Would you rather have a permanent case of the 'giggles' during funerals OR have to bark like a dog every time you hear your name?",
+    "optionA": { "text": "Funeral Giggles", "percentage": 30 },
+    "optionB": { "text": "Name Barking", "percentage": 70 },
+    "category": "funny"
+  },
+  {
+    "id": "f18",
+    "question": "Would you rather have your life narrated by Gilbert Gottfried OR scored by a kazoo orchestra?",
+    "optionA": { "text": "Narrated (Gottfried)", "percentage": 35 },
+    "optionB": { "text": "Kazoo Orchestra", "percentage": 65 },
+    "category": "funny"
+  },
+  {
+    "id": "f19",
+    "question": "Would you rather have a nose that honks like a bike horn OR feet that squeak like dog toys?",
+    "optionA": { "text": "Honking Nose", "percentage": 42 },
+    "optionB": { "text": "Squeaky Feet", "percentage": 58 },
+    "category": "funny"
+  },
+  {
+    "id": "f20",
+    "question": "Would you rather sneeze out a literal rubber duck OR burp out a live goldfish?",
+    "optionA": { "text": "Rubber Duck Sneeze", "percentage": 52 },
+    "optionB": { "text": "Goldfish Burp", "percentage": 48 },
+    "category": "funny"
+  },
+  {
+    "id": "f21",
+    "question": "Would you rather always have a tiny bird on your head OR a tiny monkey on your shoulder?",
+    "optionA": { "text": "Head Bird", "percentage": 40 },
+    "optionB": { "text": "Shoulder Monkey", "percentage": 60 },
+    "category": "funny"
+  },
+  {
+    "id": "f22",
+    "question": "Would you rather have a permanent bad hair day OR a permanent piece of spinach in your teeth?",
+    "optionA": { "text": "Bad Hair", "percentage": 75 },
+    "optionB": { "text": "Spinach Teeth", "percentage": 25 },
+    "category": "funny"
+  },
+  {
+    "id": "f23",
+    "question": "Would you rather have to talk like Yoda OR walk like a penguin?",
+    "optionA": { "text": "Talk like Yoda", "percentage": 55 },
+    "optionB": { "text": "Walk like Penguin", "percentage": 45 },
+    "category": "funny"
+  },
+  {
+    "id": "f24",
+    "question": "Would you rather have to wear a giant diaper in public for a day OR wear a sign that says 'I still wet the bed'?",
+    "optionA": { "text": "Giant Diaper", "percentage": 48 },
+    "optionB": { "text": "Bedwetter Sign", "percentage": 52 },
+    "category": "funny"
+  },
+  {
+    "id": "f25",
+    "question": "Would you rather have to eat a bowl of cat food OR have to let a stranger lick your face?",
+    "optionA": { "text": "Cat Food", "percentage": 30 },
+    "optionB": { "text": "Licked by Stranger", "percentage": 70 },
+    "category": "funny"
+  },
+  {
+    "id": "f26",
+    "question": "Would you rather have a face that looks like a butt OR a butt that looks like a face?",
+    "optionA": { "text": "Face like Butt", "percentage": 15 },
+    "optionB": { "text": "Butt like Face", "percentage": 85 },
+    "category": "funny"
+  },
+  {
+    "id": "f27",
+    "question": "Would you rather always have to skip instead of walking OR always have to crawl instead of walking?",
+    "optionA": { "text": "Skip Everywhere", "percentage": 80 },
+    "optionB": { "text": "Crawl Everywhere", "percentage": 20 },
+    "category": "funny"
+  },
+  {
+    "id": "f28",
+    "question": "Would you rather have to wear a clown nose for the rest of your life OR giant clown shoes?",
+    "optionA": { "text": "Clown Nose", "percentage": 75 },
+    "optionB": { "text": "Clown Shoes", "percentage": 25 },
+    "category": "funny"
+  },
+  {
+    "id": "f29",
+    "question": "Would you rather have to end every sentence with '...in my pants' OR start every sentence with 'My mommy said...'?",
+    "optionA": { "text": "In My Pants", "percentage": 60 },
+    "optionB": { "text": "My Mommy Said", "percentage": 40 },
+    "category": "funny"
+  },
+  {
+    "id": "f30",
+    "question": "Would you rather have a pet penguin that follows you everywhere OR a pet monkey that lives on your head?",
+    "optionA": { "text": "Penguin Friend", "percentage": 65 },
+    "optionB": { "text": "Head Monkey", "percentage": 35 },
+    "category": "funny"
+  },
+  {
+    "id": "f31",
+    "question": "Would you rather sneeze glitters OR sweat maple syrup?",
+    "optionA": { "text": "Glitter Sneeze", "percentage": 48 },
+    "optionB": { "text": "Syrup Sweat", "percentage": 52 },
+    "category": "funny"
+  },
+  {
+    "id": "f32",
+    "question": "Would you rather always sound like you're on helium OR always sound like you're underwater?",
+    "optionA": { "text": "Helium Voice", "percentage": 55 },
+    "optionB": { "text": "Underwater Voice", "percentage": 45 },
+    "category": "funny"
+  },
+  {
+    "id": "f33",
+    "question": "Would you rather have to dance everywhere you go OR sing everything you say?",
+    "optionA": { "text": "Dance Everywhere", "percentage": 40 },
+    "optionB": { "text": "Sing Everything", "percentage": 60 },
+    "category": "funny"
+  },
+  {
+    "id": "f34",
+    "question": "Would you rather have a tiny horse that you can ride (somehow) OR a giant hamster the size of a dog?",
+    "optionA": { "text": "Tiny Horse", "percentage": 70 },
+    "optionB": { "text": "Giant Hamster", "percentage": 30 },
+    "category": "funny"
+  },
+  {
+    "id": "f35",
+    "question": "Would you rather have to wear a tuxedo to bed OR pajamas to a wedding?",
+    "optionA": { "text": "Bed Tuxedo", "percentage": 45 },
+    "optionB": { "text": "Wedding Pajamas", "percentage": 55 },
+    "category": "funny"
+  }
+]

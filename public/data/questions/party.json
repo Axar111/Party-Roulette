@@ -1,0 +1,205 @@
+[
+  {
+    "id": "p1",
+    "question": "Would you rather always have to sing instead of speaking OR always have to dance instead of walking?",
+    "optionA": { "text": "Sing instead of speaking", "percentage": 35 },
+    "optionB": { "text": "Dance instead of walking", "percentage": 65 },
+    "category": "party"
+  },
+  {
+    "id": "p2",
+    "question": "Would you rather find $100 on the floor OR find a lost puppy and return it to its owner for a $200 reward?",
+    "optionA": { "text": "Find $100", "percentage": 25 },
+    "optionB": { "text": "Return puppy", "percentage": 75 },
+    "category": "party"
+  },
+  {
+    "id": "p3",
+    "question": "Would you rather have to announce to everyone when you have to go to the bathroom or have to high-five everyone you meet?",
+    "optionA": { "text": "Announce bathroom", "percentage": 15 },
+    "optionB": { "text": "High-five everyone", "percentage": 85 },
+    "category": "party"
+  },
+  {
+    "id": "p4",
+    "question": "Would you rather go to a party where you don't know anyone or go to a party with your ex?",
+    "optionA": { "text": "Unknown party", "percentage": 68 },
+    "optionB": { "text": "Party with ex", "percentage": 32 },
+    "category": "party"
+  },
+  {
+    "id": "p5",
+    "question": "Would you rather be the first person to leave a party or the last person to leave?",
+    "optionA": { "text": "First to leave", "percentage": 42 },
+    "optionB": { "text": "Last to leave", "percentage": 58 },
+    "category": "party"
+  },
+  {
+    "id": "p7",
+    "question": "Would you rather have to start every sentence with 'As the prophecy foretold...' or end every sentence with '...in accordance with the law'?",
+    "optionA": { "text": "Start prophecy", "percentage": 48 },
+    "optionB": { "text": "End law", "percentage": 52 },
+    "category": "party"
+  },
+  {
+    "id": "p8",
+    "question": "Would you rather be the only person dancing at a party or the only person not dancing?",
+    "optionA": { "text": "Only one dancing", "percentage": 38 },
+    "optionB": { "text": "Only one still", "percentage": 62 },
+    "category": "party"
+  },
+  {
+    "id": "p9",
+    "question": "Would you rather always have to skip everywhere you go or always have to shout everything you say?",
+    "optionA": { "text": "Skip everywhere", "percentage": 82 },
+    "optionB": { "text": "Shout everything", "percentage": 18 },
+    "category": "party"
+  },
+  {
+    "id": "p10",
+    "question": "Would you rather have to give a 5-minute speech every time you enter a room or have to perform a 10-second dance every time you leave?",
+    "optionA": { "text": "5-min Speech", "percentage": 25 },
+    "optionB": { "text": "10-sec Dance", "percentage": 75 },
+    "category": "party"
+  },
+  {
+    "id": "p11",
+    "question": "Would you rather have a party where every guest has to dress like you OR where you have to dress like every guest?",
+    "optionA": { "text": "Everyone like Me", "percentage": 65 },
+    "optionB": { "text": "Me like Everyone", "percentage": 35 },
+    "category": "party"
+  },
+  {
+    "id": "p12",
+    "question": "Would you rather have a never-ending supply of free pizza for every party OR a never-ending supply of free high-end drinks?",
+    "optionA": { "text": "Free Pizza", "percentage": 42 },
+    "optionB": { "text": "Free Drinks", "percentage": 58 },
+    "category": "party"
+  },
+  {
+    "id": "p13",
+    "question": "Would you rather be the DJ at every party you attend OR the bartender?",
+    "optionA": { "text": "DJ", "percentage": 48 },
+    "optionB": { "text": "Bartender", "percentage": 52 },
+    "category": "party"
+  },
+  {
+    "id": "p14",
+    "question": "Would you rather have to karaoke to every single song played OR be the designated driver for every party for a year?",
+    "optionA": { "text": "Karaoke Every Song", "percentage": 30 },
+    "optionB": { "text": "Designated Driver", "percentage": 70 },
+    "category": "party"
+  },
+  {
+    "id": "p15",
+    "question": "Would you rather have a party where every drink is served in a baby bottle OR where every guest has to wear their clothes backwards?",
+    "optionA": { "text": "Baby Bottles", "percentage": 55 },
+    "optionB": { "text": "Backwards Clothes", "percentage": 45 },
+    "category": "party"
+  },
+  {
+    "id": "p16",
+    "question": "Would you rather be the life of the party but forget everything OR be a wallflower and remember every detail?",
+    "optionA": { "text": "Life of Party", "percentage": 65 },
+    "optionB": { "text": "Wallflower", "percentage": 35 },
+    "category": "party"
+  },
+  {
+    "id": "p17",
+    "question": "Would you rather have to dance with the host's parents OR have to dance with the person who is most drunk?",
+    "optionA": { "text": "Host's Parents", "percentage": 52 },
+    "optionB": { "text": "Drunkest Person", "percentage": 48 },
+    "category": "party"
+  },
+  {
+    "id": "p18",
+    "question": "Would you rather have to use a megaphone to talk for the entire night OR have to whisper everything into people's ears?",
+    "optionA": { "text": "Megaphone", "percentage": 40 },
+    "optionB": { "text": "Whispering", "percentage": 60 },
+    "category": "party"
+  },
+  {
+    "id": "p19",
+    "question": "Would you rather have a party where the only music is 'Baby Shark' on loop OR where there is no music at all?",
+    "optionA": { "text": "Baby Shark", "percentage": 15 },
+    "optionB": { "text": "No Music", "percentage": 85 },
+    "category": "party"
+  },
+  {
+    "id": "p20",
+    "question": "Would you rather have to speak in a fake accent for the whole night OR have to speak only in rhymes?",
+    "optionA": { "text": "Fake Accent", "percentage": 58 },
+    "optionB": { "text": "Rhymes Only", "percentage": 42 },
+    "category": "party"
+  },
+  {
+    "id": "p21",
+    "question": "Would you rather be the person who brings too much food OR the person who brings too much booze?",
+    "optionA": { "text": "Too Much Food", "percentage": 48 },
+    "optionB": { "text": "Too Much Booze", "percentage": 52 },
+    "category": "party"
+  },
+  {
+    "id": "p22",
+    "question": "Would you rather have to host a party for your boss OR have to host a party for your high school ex?",
+    "optionA": { "text": "Host for Boss", "percentage": 70 },
+    "optionB": { "text": "Host for Ex", "percentage": 30 },
+    "category": "party"
+  },
+  {
+    "id": "p23",
+    "question": "Would you rather have a party where everyone has to wear a blindfold OR where everyone has to be silent?",
+    "optionA": { "text": "Blindfolded", "percentage": 80 },
+    "optionB": { "text": "Silent Party", "percentage": 20 },
+    "category": "party"
+  },
+  {
+    "id": "p24",
+    "question": "Would you rather be the host of a failed party OR the guest at a legendary party where you're ignored?",
+    "optionA": { "text": "Failed Host", "percentage": 35 },
+    "optionB": { "text": "Ignored Guest", "percentage": 65 },
+    "category": "party"
+  },
+  {
+    "id": "p25",
+    "question": "Would you rather have a party that lasts 24 hours straight OR a party that is only 30 minutes long but absolutely epic?",
+    "optionA": { "text": "24h Marathon", "percentage": 45 },
+    "optionB": { "text": "30m Epic", "percentage": 55 },
+    "category": "party"
+  },
+  {
+    "id": "p26",
+    "question": "Would you rather have to perform a solo dance for 5 minutes OR give a 10-minute toast in front of everyone?",
+    "optionA": { "text": "Solo Dance", "percentage": 40 },
+    "optionB": { "text": "Long Toast", "percentage": 60 },
+    "category": "party"
+  },
+  {
+    "id": "p27",
+    "question": "Would you rather have a party themed around 'The 80s' OR 'The Future'?",
+    "optionA": { "text": "The 80s", "percentage": 52 },
+    "optionB": { "text": "The Future", "percentage": 48 },
+    "category": "party"
+  },
+  {
+    "id": "p28",
+    "question": "Would you rather have a party at a mansion OR on a private yacht?",
+    "optionA": { "text": "Mansion", "percentage": 42 },
+    "optionB": { "text": "Yacht", "percentage": 58 },
+    "category": "party"
+  },
+  {
+    "id": "p29",
+    "question": "Would you rather be the first person to arrive at a party OR the last person to leave?",
+    "optionA": { "text": "First Arrive", "percentage": 38 },
+    "optionB": { "text": "Last Leave", "percentage": 62 },
+    "category": "party"
+  },
+  {
+    "id": "p30",
+    "question": "Would you rather have a party where you don't recognize any of the music OR any of the food?",
+    "optionA": { "text": "Unknown Music", "percentage": 60 },
+    "optionB": { "text": "Unknown Food", "percentage": 40 },
+    "category": "party"
+  }
+]

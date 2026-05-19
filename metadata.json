@@ -1,0 +1,6 @@
+{
+  "name": "Party Roulette: Viral Group Games",
+  "description": "The ultimate party companion featuring Truth or Dare, Paranoia, Never Have I Ever, Most Likely To, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

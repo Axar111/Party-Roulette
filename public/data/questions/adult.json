@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "a1",
+    "question": "Would you rather have your browser history made public OR have your parents read every text you've ever sent?",
+    "optionA": { "text": "Public history", "percentage": 35 },
+    "optionB": { "text": "Parents read texts", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a3",
+    "question": "Would you rather have to walk everywhere in only your underwear OR have your private photos leaked to your boss?",
+    "optionA": { "text": "Underwear walk", "percentage": 75 },
+    "optionB": { "text": "Photos leaked", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a4",
+    "question": "Would you rather have a 1-night stand with your high school crush OR your current boss?",
+    "optionA": { "text": "High school crush", "percentage": 92 },
+    "optionB": { "text": "Current boss", "percentage": 8 },
+    "category": "adult"
+  },
+  {
+    "id": "a5",
+    "question": "Would you rather marry someone for love but they are terrible in bed OR marry someone for money and they are amazing in bed?",
+    "optionA": { "text": "Love / Bad in bed", "percentage": 42 },
+    "optionB": { "text": "Money / Great in bed", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a6",
+    "question": "Would you rather date someone who has a very weird kink you hate OR date someone who is completely vanilla and boring?",
+    "optionA": { "text": "Weird kink", "percentage": 35 },
+    "optionB": { "text": "Vanilla/Boring", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a7",
+    "question": "Would you rather accidentally send a 'spicy' text to your boss OR to your parents?",
+    "optionA": { "text": "To Boss", "percentage": 48 },
+    "optionB": { "text": "To Parents", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a8",
+    "question": "Would you rather get caught doing it in a public park OR get caught in your office at work?",
+    "optionA": { "text": "Public Park", "percentage": 60 },
+    "optionB": { "text": "Office", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a9",
+    "question": "Would you rather have to sleep with your best friend's ex OR with your sibling's best friend?",
+    "optionA": { "text": "Best friend's ex", "percentage": 55 },
+    "optionB": { "text": "Sibling's friend", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a11",
+    "question": "Would you rather have to wear a collar and leash in public for a day OR wear a sign that says 'Ask me about my weirdest kink' for a day?",
+    "optionA": { "text": "Collar & Leash", "percentage": 40 },
+    "optionB": { "text": "Kink Sign", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a12",
+    "question": "Would you rather your partner be a literal professional at everything in bed but show no emotion OR have a partner who is extremely passionate but totally clueless about what to do?",
+    "optionA": { "text": "Cold Pro", "percentage": 25 },
+    "optionB": { "text": "Passionate Clueless", "percentage": 75 },
+    "category": "adult"
+  },
+  {
+    "id": "a13",
+    "question": "Would you rather send an accidental 'dirty' selfie to your grandma OR to your boss?",
+    "optionA": { "text": "Grandma", "percentage": 30 },
+    "optionB": { "text": "Boss", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a14",
+    "question": "Would you rather find out your partner has been cheating on you with a stranger OR with someone you actually know and hate?",
+    "optionA": { "text": "Stranger", "percentage": 85 },
+    "optionB": { "text": "Secret Enemy", "percentage": 15 },
+    "category": "adult"
+  },
+  {
+    "id": "a15",
+    "question": "Would you rather have your partner's parents walk in on you in the middle of it OR have your own parents walk in?",
+    "optionA": { "text": "Partner's Parents", "percentage": 65 },
+    "optionB": { "text": "My Parents", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a16",
+    "question": "Would you rather accidentally moan your ex's name during it OR moaning the name of your partner's best friend?",
+    "optionA": { "text": "Ex's Name", "percentage": 58 },
+    "optionB": { "text": "Best Friend's Name", "percentage": 42 },
+    "category": "adult"
+  },
+  {
+    "id": "a17",
+    "question": "Would you rather have a partner who is way too loud in the bedroom OR one who is completely silent?",
+    "optionA": { "text": "Too Loud", "percentage": 72 },
+    "optionB": { "text": "Silent", "percentage": 28 },
+    "category": "adult"
+  },
+  {
+    "id": "a18",
+    "question": "Would you rather your partner have a secret onlyfans account OR find out they were a former adult film star?",
+    "optionA": { "text": "Current Onlyfans", "percentage": 45 },
+    "optionB": { "text": "Former Star", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a19",
+    "question": "Would you rather have your partner be a loud 'screamer' OR completely silent and expressionless?",
+    "optionA": { "text": "Screamer", "percentage": 78 },
+    "optionB": { "text": "Silent", "percentage": 22 },
+    "category": "adult"
+  },
+  {
+    "id": "a20",
+    "question": "Would you rather get caught by your boss during a 'quickie' in the breakroom OR have your parents find your 'toy' collection?",
+    "optionA": { "text": "Caught by Boss", "percentage": 45 },
+    "optionB": { "text": "Toy Collection Found", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a21",
+    "question": "Would you rather have a partner who wants it 5 times a day OR once every two months?",
+    "optionA": { "text": "5x a day", "percentage": 62 },
+    "optionB": { "text": "1x every 2 months", "percentage": 38 },
+    "category": "adult"
+  },
+  {
+    "id": "a22",
+    "question": "Would you rather date someone who has a very high 'number' but is incredible, OR someone who has a 'number' of zero but is boring?",
+    "optionA": { "text": "High # / Incredible", "percentage": 82 },
+    "optionB": { "text": "Zero # / Boring", "percentage": 18 },
+    "category": "adult"
+  },
+  {
+    "id": "a23",
+    "question": "Would you rather accidentally like your ex's 'spicy' photo from 3 years ago OR have your partner find your search history for your ex?",
+    "optionA": { "text": "Like Photo", "percentage": 55 },
+    "optionB": { "text": "Search History", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a24",
+    "question": "Would you rather have to roleplay as a clown OR roleplay as a literal baby?",
+    "optionA": { "text": "Clown", "percentage": 95 },
+    "optionB": { "text": "Baby", "percentage": 5 },
+    "category": "adult"
+  },
+  {
+    "id": "a25",
+    "question": "Would you rather your partner have a secret foot fetish OR a secret diaper fetish?",
+    "optionA": { "text": "Foot Fetish", "percentage": 98 },
+    "optionB": { "text": "Diaper Fetish", "percentage": 2 },
+    "category": "adult"
+  },
+  {
+    "id": "a26",
+    "question": "Would you rather get a tattoo of your worst ex's name OR have to go on a date with your partner's most attractive sibling?",
+    "optionA": { "text": "Ex's Name Tattoo", "percentage": 12 },
+    "optionB": { "text": "Sibling Date", "percentage": 88 },
+    "category": "adult"
+  },
+  {
+    "id": "a27",
+    "question": "Would you rather have to wear a 'spicy' costume for an entire year OR have a permanent tattoo of a very suggestive emoji on your neck?",
+    "optionA": { "text": "Suggestive Costume", "percentage": 70 },
+    "optionB": { "text": "Suggestive Tattoo", "percentage": 30 },
+    "category": "adult"
+  },
+  {
+    "id": "a28",
+    "question": "Would you rather have your partner be a professional adult entertainer OR find out they have a secret second family?",
+    "optionA": { "text": "Adult Entertainer", "percentage": 85 },
+    "optionB": { "text": "Second Family", "percentage": 15 },
+    "category": "adult"
+  },
+  {
+    "id": "a29",
+    "question": "Would you rather date someone who is into some really weird BDSM OR someone who only wants to do it in the dark under the covers?",
+    "optionA": { "text": "Weird BDSM", "percentage": 48 },
+    "optionB": { "text": "Dark/Covers", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a30",
+    "question": "Would you rather accidentally walk in on your parents OR have your parents accidentally walk in on you?",
+    "optionA": { "text": "Walk in on Parents", "percentage": 35 },
+    "optionB": { "text": "Parents Walk in", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a31",
+    "question": "Would you rather have a partner who is obsessed with your feet OR one who is obsessed with your armpits?",
+    "optionA": { "text": "Foot Obsession", "percentage": 92 },
+    "optionB": { "text": "Armpit Obsession", "percentage": 8 },
+    "category": "adult"
+  },
+  {
+    "id": "a32",
+    "question": "Would you rather be caught 'taking care of yourself' by your roommate OR by a delivery person?",
+    "optionA": { "text": "Roommate", "percentage": 60 },
+    "optionB": { "text": "Delivery Person", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a33",
+    "question": "Would you rather have a one-night stand with your boss's spouse OR with your partner's best friend?",
+    "optionA": { "text": "Boss's Spouse", "percentage": 22 },
+    "optionB": { "text": "Partner's Friend", "percentage": 78 },
+    "category": "adult"
+  },
+  {
+    "id": "a34",
+    "question": "Would you rather have to use whipped cream every time you do it OR have to use chocolate syrup every time?",
+    "optionA": { "text": "Whipped Cream", "percentage": 55 },
+    "optionB": { "text": "Chocolate Syrup", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a35",
+    "question": "Would you rather date someone who has a 'spicy' video of you OR date someone who has a 'spicy' video of your ex?",
+    "optionA": { "text": "Video of Me", "percentage": 42 },
+    "optionB": { "text": "Video of Ex", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a36",
+    "question": "Would you rather have to announce your climax with a megaphone OR have to sing a 30-second opera solo immediately after?",
+    "optionA": { "text": "Megaphone", "percentage": 18 },
+    "optionB": { "text": "Opera Solo", "percentage": 82 },
+    "category": "adult"
+  },
+  {
+    "id": "a37",
+    "question": "Would you rather your partner be into roleplaying as a superhero OR as a doctor?",
+    "optionA": { "text": "Superhero", "percentage": 52 },
+    "optionB": { "text": "Doctor", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a38",
+    "question": "Would you rather have a partner who is 'too endowed' but doesn't know how to use it OR one who is 'under endowed' but is a master at it?",
+    "optionA": { "text": "Big / Clueless", "percentage": 45 },
+    "optionB": { "text": "Small / Master", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a39",
+    "question": "Would you rather accidentally upload a 'private' photo to your LinkedIn OR to your family group chat?",
+    "optionA": { "text": "LinkedIn", "percentage": 25 },
+    "optionB": { "text": "Family Group", "percentage": 75 },
+    "category": "adult"
+  },
+  {
+    "id": "a40",
+    "question": "Would you rather date someone who has a very high 'body count' but is incredible in bed OR someone who has a body count of 1 but is terrible?",
+    "optionA": { "text": "High Count / Great", "percentage": 88 },
+    "optionB": { "text": "Count of 1 / Terrible", "percentage": 12 },
+    "category": "adult"
+  },
+  {
+    "id": "a41",
+    "question": "Would you rather have a partner who is obsessed with BDSM OR a partner who is strictly vanilla?",
+    "optionA": { "text": "BDSM Obsessed", "percentage": 45 },
+    "optionB": { "text": "Strictly Vanilla", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a42",
+    "question": "Would you rather get caught 'servicing' your partner by your boss OR by your partner's parents?",
+    "optionA": { "text": "Caught by Boss", "percentage": 42 },
+    "optionB": { "text": "Caught by Parents", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a43",
+    "question": "Would you rather have your partner moan your name too loud OR your ex's name by mistake?",
+    "optionA": { "text": "Too Loud", "percentage": 88 },
+    "optionB": { "text": "Ex's Name", "percentage": 12 },
+    "category": "adult"
+  },
+  {
+    "id": "a44",
+    "question": "Would you rather do it in a crowded elevator OR in the back of an Uber?",
+    "optionA": { "text": "Elevator", "percentage": 30 },
+    "optionB": { "text": "Uber", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a45",
+    "question": "Would you rather have a 3-way with your partner and their best friend OR your partner and a total stranger?",
+    "optionA": { "text": "Best Friend", "percentage": 25 },
+    "optionB": { "text": "Stranger", "percentage": 75 },
+    "category": "adult"
+  },
+  {
+    "id": "a46",
+    "question": "Would you rather use chocolate sauce OR whipped cream every single time?",
+    "optionA": { "text": "Chocolate", "percentage": 48 },
+    "optionB": { "text": "Whipped Cream", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a47",
+    "question": "Would you rather have a partner who is a master of 'tools' OR a master of their tongue?",
+    "optionA": { "text": "Tools", "percentage": 20 },
+    "optionB": { "text": "Tongue", "percentage": 80 },
+    "category": "adult"
+  },
+  {
+    "id": "a48",
+    "question": "Would you rather send a 'spicy' photo to your entire contact list OR to your grandmother only?",
+    "optionA": { "text": "Contact List", "percentage": 5 },
+    "optionB": { "text": "Grandmother", "percentage": 95 },
+    "category": "adult"
+  },
+  {
+    "id": "a49",
+    "question": "Would you rather be recorded without knowing OR record yourself and accidentally post it?",
+    "optionA": { "text": "Hidden Cam", "percentage": 15 },
+    "optionB": { "text": "Accidental Post", "percentage": 85 },
+    "category": "adult"
+  },
+  {
+    "id": "a50",
+    "question": "Would you rather have a one-night stand with a celebrity you hate OR with your high school teacher?",
+    "optionA": { "text": "Hated Celeb", "percentage": 65 },
+    "optionB": { "text": "HS Teacher", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a51",
+    "question": "Would you rather have to use ice cubes OR hot wax during the 'act'?",
+    "optionA": { "text": "Ice Cubes", "percentage": 75 },
+    "optionB": { "text": "Hot Wax", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a52",
+    "question": "Would you rather find out your partner has a secret 'spicy' side job OR a secret 'spicy' fan account?",
+    "optionA": { "text": "Side Job", "percentage": 55 },
+    "optionB": { "text": "Fan Account", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a53",
+    "question": "Would you rather have to roleplay as a cop and criminal OR doctor and patient?",
+    "optionA": { "text": "Cop / Criminal", "percentage": 52 },
+    "optionB": { "text": "Doctor / Patient", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a54",
+    "question": "Would you rather get a 'happy ending' from a stranger OR give a 'happy ending' to a stranger for $1000?",
+    "optionA": { "text": "Receive", "percentage": 68 },
+    "optionB": { "text": "Give", "percentage": 32 },
+    "category": "adult"
+  },
+  {
+    "id": "a55",
+    "question": "Would you rather your partner be into 'sharing' you with others OR being 'shared' with you by others?",
+    "optionA": { "text": "Partner Shared", "percentage": 40 },
+    "optionB": { "text": "Me Shared", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a56",
+    "question": "Would you rather have to announce your 'arrival' at the top of your lungs OR stay completely silent like a statue?",
+    "optionA": { "text": "Loud Announce", "percentage": 45 },
+    "optionB": { "text": "Statue Silent", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a57",
+    "question": "Would you rather do it in the ocean with sharks nearby OR in a forest with bears nearby?",
+    "optionA": { "text": "Ocean/Sharks", "percentage": 42 },
+    "optionB": { "text": "Forest/Bears", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a58",
+    "question": "Would you rather date someone who has a foot fetish OR a hand fetish?",
+    "optionA": { "text": "Feet", "percentage": 70 },
+    "optionB": { "text": "Hands", "percentage": 30 },
+    "category": "adult"
+  },
+  {
+    "id": "a59",
+    "question": "Would you rather have to wear handcuffs for 24 hours OR a blindfold for 24 hours?",
+    "optionA": { "text": "Handcuffs", "percentage": 60 },
+    "optionB": { "text": "Blindfold", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a60",
+    "question": "Would you rather have your partner be a 'moaner' OR a 'talker'?",
+    "optionA": { "text": "Moaner", "percentage": 65 },
+    "optionB": { "text": "Talker", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a61",
+    "question": "Would you rather be with someone who is way older than you OR way younger than you?",
+    "optionA": { "text": "Much Older", "percentage": 52 },
+    "optionB": { "text": "Much Younger", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a62",
+    "question": "Would you rather have a partner who is into 'choking' OR 'spanking'?",
+    "optionA": { "text": "Choking", "percentage": 45 },
+    "optionB": { "text": "Spanking", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a63",
+    "question": "Would you rather do it on a plane (Mile High Club) OR in a public restroom?",
+    "optionA": { "text": "Plane", "percentage": 82 },
+    "optionB": { "text": "Restroom", "percentage": 18 },
+    "category": "adult"
+  },
+  {
+    "id": "a64",
+    "question": "Would you rather have your partner be a 'biter' OR a 'scratcher'?",
+    "optionA": { "text": "Biter", "percentage": 40 },
+    "optionB": { "text": "Scratcher", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a65",
+    "question": "Would you rather date a professional athlete OR a professional adult film star?",
+    "optionA": { "text": "Athlete", "percentage": 75 },
+    "optionB": { "text": "Adult Star", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a66",
+    "question": "Would you rather have your partner be 'top' dominant OR 'bottom' dominant?",
+    "optionA": { "text": "Top", "percentage": 55 },
+    "optionB": { "text": "Bottom", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a67",
+    "question": "Would you rather use a 'toy' during every single session OR never be allowed to use one again?",
+    "optionA": { "text": "Every Time", "percentage": 48 },
+    "optionB": { "text": "Never Again", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a68",
+    "question": "Would you rather your partner have a secret 'spicy' tattoo you didn't know about OR a secret 'spicy' piercing?",
+    "optionA": { "text": "Tattoo", "percentage": 63 },
+    "optionB": { "text": "Piercing", "percentage": 37 },
+    "category": "adult"
+  },
+  {
+    "id": "a69",
+    "question": "Would you rather do it in the morning immediately after waking up OR late at night right before sleep?",
+    "optionA": { "text": "Morning", "percentage": 50 },
+    "optionB": { "text": "Night", "percentage": 50 },
+    "category": "adult"
+  },
+  {
+    "id": "a70",
+    "question": "Would you rather date someone who has a very dirty mind OR someone who is pure and innocent?",
+    "optionA": { "text": "Dirty Mind", "percentage": 78 },
+    "optionB": { "text": "Pure/Innocent", "percentage": 22 },
+    "category": "adult"
+  },
+  {
+    "id": "a71",
+    "question": "Would you rather have a partner who is deeply into public play OR a partner who is strictly and exclusively private?",
+    "optionA": { "text": "Public Play", "percentage": 48 },
+    "optionB": { "text": "Strictly Private", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a72",
+    "question": "Would you rather have to wear a vibration device controlled by your partner in public OR have to go commando for an entire month?",
+    "optionA": { "text": "Controlled Device", "percentage": 60 },
+    "optionB": { "text": "Commando Month", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a73",
+    "question": "Would you rather be a pure submissive OR a pure dominant with no room for switching?",
+    "optionA": { "text": "Pure Sub", "percentage": 45 },
+    "optionB": { "text": "Pure Dom", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a74",
+    "question": "Would you rather have your partner be into 'roleplay' every single time OR 'dirty talk' every single time?",
+    "optionA": { "text": "Roleplay", "percentage": 35 },
+    "optionB": { "text": "Dirty Talk", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a75",
+    "question": "Would you rather find out your partner has a secret vault of 'toys' OR a secret burner phone for 'spicy' chats?",
+    "optionA": { "text": "Toy Vault", "percentage": 82 },
+    "optionB": { "text": "Burner Phone", "percentage": 18 },
+    "category": "adult"
+  },
+  {
+    "id": "a76",
+    "question": "Would you rather have a 3-way with two strangers OR two of your partner's actual friends?",
+    "optionA": { "text": "Strangers", "percentage": 75 },
+    "optionB": { "text": "Partner's Friends", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a77",
+    "question": "Would you rather have to film every session OR never be allowed to look at your partner's body while doing it?",
+    "optionA": { "text": "Film Everything", "percentage": 42 },
+    "optionB": { "text": "No Looking", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a78",
+    "question": "Would you rather have to do it in the backseat of a crowded bus OR in the middle of a public park at night?",
+    "optionA": { "text": "Crowded Bus", "percentage": 15 },
+    "optionB": { "text": "Public Park", "percentage": 85 },
+    "category": "adult"
+  },
+  {
+    "id": "a79",
+    "question": "Would you rather watch your partner with someone else (cuckolding) OR have your partner watch you with someone else?",
+    "optionA": { "text": "Watch Partner", "percentage": 30 },
+    "optionB": { "text": "Partner Watches", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a80",
+    "question": "Would you rather your partner be a professional adult film star OR a professional 'escort'?",
+    "optionA": { "text": "Film Star", "percentage": 65 },
+    "optionB": { "text": "Escort", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a81",
+    "question": "Would you rather have a partner who is really into 'spanking' OR into 'bondage'?",
+    "optionA": { "text": "Spanking", "percentage": 52 },
+    "optionB": { "text": "Bondage", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a82",
+    "question": "Would you rather your partner use 'toys' on you every time OR you use 'toys' on your partner every time?",
+    "optionA": { "text": "On Me", "percentage": 45 },
+    "optionB": { "text": "On Partner", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a83",
+    "question": "Would you rather have a partner who is extremely 'vocal' OR one who is a 'silent' but intense lover?",
+    "optionA": { "text": "Vocal", "percentage": 70 },
+    "optionB": { "text": "Silent/Intense", "percentage": 30 },
+    "category": "adult"
+  },
+  {
+    "id": "a84",
+    "question": "Would you rather do it in a shower at a gym OR in a tent at a music festival?",
+    "optionA": { "text": "Gym Shower", "percentage": 38 },
+    "optionB": { "text": "Festival Tent", "percentage": 62 },
+    "category": "adult"
+  },
+  {
+    "id": "a85",
+    "question": "Would you rather have your partner wear a 'sexy' outfit chosen by you OR you wear one chosen by them?",
+    "optionA": { "text": "You Choose", "percentage": 40 },
+    "optionB": { "text": "They Choose", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a86",
+    "question": "Would you rather explore a 'glory hole' OR visit a 'swingers club'?",
+    "optionA": { "text": "Glory Hole", "percentage": 10 },
+    "optionB": { "text": "Swingers Club", "percentage": 90 },
+    "category": "adult"
+  },
+  {
+    "id": "a87",
+    "question": "Would you rather have a partner who is into 'roleplaying' as a student/teacher OR boss/secretary?",
+    "optionA": { "text": "Student/Teacher", "percentage": 55 },
+    "optionB": { "text": "Boss/Secretary", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a88",
+    "question": "Would you rather be with someone who is your 'soulmate' but bad in bed OR a total stranger who is a 'god/goddess' in bed?",
+    "optionA": { "text": "Soulmate / Bad", "percentage": 35 },
+    "optionB": { "text": "Stranger / Godly", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a89",
+    "question": "Would you rather have a partner who wants to film everything OR one who wants to take 'spicy' photos of you?",
+    "optionA": { "text": "Film Everything", "percentage": 30 },
+    "optionB": { "text": "Take Photos", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a90",
+    "question": "Would you rather have sessions that last only 5 minutes but are explosive OR sessions that last 2 hours but are mellow?",
+    "optionA": { "text": "5-min Explosive", "percentage": 48 },
+    "optionB": { "text": "2-hour Mellow", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a91",
+    "question": "Would you rather do it in a library OR in a movie theater?",
+    "optionA": { "text": "Library", "percentage": 55 },
+    "optionB": { "text": "Movie Theater", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a92",
+    "question": "Would you rather your partner use 'blindfolds' OR 'silk ties' to restrain you?",
+    "optionA": { "text": "Blindfold", "percentage": 60 },
+    "optionB": { "text": "Silk Ties", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a93",
+    "question": "Would you rather date someone who has a 'sexting' obsession OR someone who has a 'phone sex' obsession?",
+    "optionA": { "text": "Sexting", "percentage": 75 },
+    "optionB": { "text": "Phone Sex", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a94",
+    "question": "Would you rather do the '69' position for 30 minutes OR give a 1-hour massage with no 'happy ending'?",
+    "optionA": { "text": "69 Position", "percentage": 65 },
+    "optionB": { "text": "1-hour Massage", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a95",
+    "question": "Would you rather have your partner moan 'yes' OR moan your name?",
+    "optionA": { "text": "Saying 'Yes'", "percentage": 40 },
+    "optionB": { "text": "My Name", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a96",
+    "question": "Would you rather get a 'wax' in an intimate area OR get a 'piercing' in an intimate area?",
+    "optionA": { "text": "Intimate Wax", "percentage": 82 },
+    "optionB": { "text": "Intimate Piercing", "percentage": 18 },
+    "category": "adult"
+  },
+  {
+    "id": "a97",
+    "question": "Would you rather your partner be a 'submissive' OR a 'brat'?",
+    "optionA": { "text": "Submissive", "percentage": 58 },
+    "optionB": { "text": "Brat", "percentage": 42 },
+    "category": "adult"
+  },
+  {
+    "id": "a98",
+    "question": "Would you rather do it on top of a washing machine on spin cycle OR in a hammock?",
+    "optionA": { "text": "Washing Machine", "percentage": 72 },
+    "optionB": { "text": "Hammock", "percentage": 28 },
+    "category": "adult"
+  },
+  {
+    "id": "a99",
+    "question": "Would you rather have your partner be into 'feet' OR into 'hands'?",
+    "optionA": { "text": "Feet Fetish", "percentage": 65 },
+    "optionB": { "text": "Hand Fetish", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a100",
+    "question": "Would you rather date someone who has a 'foursome' on their bucket list OR someone who only wants to do it in one specific room?",
+    "optionA": { "text": "Foursome Dream", "percentage": 88 },
+    "optionB": { "text": "One Room Only", "percentage": 12 },
+    "category": "adult"
+  },
+  {
+    "id": "a101",
+    "question": "Would you rather have to use 'edible' body paint OR 'honey' during the act?",
+    "optionA": { "text": "Body Paint", "percentage": 62 },
+    "optionB": { "text": "Honey", "percentage": 38 },
+    "category": "adult"
+  },
+  {
+    "id": "a102",
+    "question": "Would you rather have your partner 'talk dirty' in a different language OR in a very deep, raspy voice?",
+    "optionA": { "text": "Different Language", "percentage": 45 },
+    "optionB": { "text": "Raspy Voice", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a103",
+    "question": "Would you rather be 'walked' on a leash in private OR 'spanked' in private?",
+    "optionA": { "text": "Leash", "percentage": 35 },
+    "optionB": { "text": "Spanking", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a104",
+    "question": "Would you rather do it in the back of a taxi OR in a photobooth?",
+    "optionA": { "text": "Taxi", "percentage": 52 },
+    "optionB": { "text": "Photobooth", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a105",
+    "question": "Would you rather find out your partner has a secret 'box of videos' OR a secret 'box of outfits'?",
+    "optionA": { "text": "Videos", "percentage": 40 },
+    "optionB": { "text": "Outfits", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a106",
+    "question": "Would you rather have the 'best' session of your life but with your most hated enemy OR a 'boring' session with your crush?",
+    "optionA": { "text": "Best with Enemy", "percentage": 30 },
+    "optionB": { "text": "Boring with Crush", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a107",
+    "question": "Would you rather do it in a field of flowers OR on a trampoline?",
+    "optionA": { "text": "Flower Field", "percentage": 65 },
+    "optionB": { "text": "Trampoline", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a108",
+    "question": "Would you rather your partner be a 'professional' submissive OR a 'professional' dominant?",
+    "optionA": { "text": "Submissive", "percentage": 42 },
+    "optionB": { "text": "Dominant", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a109",
+    "question": "Would you rather have a partner who is into 'food play' OR 'water play'?",
+    "optionA": { "text": "Food Play", "percentage": 55 },
+    "optionB": { "text": "Water Play", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a110",
+    "question": "Would you rather be with someone who is 'very loud' in the bedroom OR 'very physical' (moving around a lot)?",
+    "optionA": { "text": "Loud", "percentage": 48 },
+    "optionB": { "text": "Physical", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a111",
+    "question": "Would you rather do it with your partner and a 'third' you chose OR a 'third' they chose?",
+    "optionA": { "text": "I Choose", "percentage": 50 },
+    "optionB": { "text": "They Choose", "percentage": 50 },
+    "category": "adult"
+  },
+  {
+    "id": "a112",
+    "question": "Would you rather have to announce to your neighbors what you did last night OR have to announce to your parents?",
+    "optionA": { "text": "Neighbors", "percentage": 85 },
+    "optionB": { "text": "Parents", "percentage": 15 },
+    "category": "adult"
+  },
+  {
+    "id": "a113",
+    "question": "Would you rather do it in a 'hot tub' OR in a 'sauna'?",
+    "optionA": { "text": "Hot Tub", "percentage": 72 },
+    "optionB": { "text": "Sauna", "percentage": 28 },
+    "category": "adult"
+  },
+  {
+    "id": "a114",
+    "question": "Would you rather your partner 'dominate' you for an hour OR you 'dominate' them for an hour?",
+    "optionA": { "text": "Be Dominated", "percentage": 55 },
+    "optionB": { "text": "Dominate Them", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a115",
+    "question": "Would you rather have your partner be into 'breath play' OR into 'impact play'?",
+    "optionA": { "text": "Breath Play", "percentage": 30 },
+    "optionB": { "text": "Impact Play", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a116",
+    "question": "Would you rather do it with a 'blindfold' on yourself OR on your partner?",
+    "optionA": { "text": "On Me", "percentage": 52 },
+    "optionB": { "text": "On Partner", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a117",
+    "question": "Would you rather have a partner who is into 'cosplay' (pop culture chars) OR into 'uniforms' (police, nurse, etc)?",
+    "optionA": { "text": "Cosplay", "percentage": 40 },
+    "optionB": { "text": "Uniforms", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a118",
+    "question": "Would you rather do it in a room full of 'mirrors' OR in a room with 'cameras' (that you control)?",
+    "optionA": { "text": "Mirrors", "percentage": 68 },
+    "optionB": { "text": "Cameras", "percentage": 32 },
+    "category": "adult"
+  },
+  {
+    "id": "a119",
+    "question": "Would you rather your partner be a 'begger' OR a 'giver'?",
+    "optionA": { "text": "Begger", "percentage": 25 },
+    "optionB": { "text": "Giver", "percentage": 75 },
+    "category": "adult"
+  },
+  {
+    "id": "a120",
+    "question": "Would you rather do it while watching a 'spicy' movie OR with your partner reading 'spicy' stories to you?",
+    "optionA": { "text": "Watch Movie", "percentage": 45 },
+    "optionB": { "text": "Read Stories", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a121",
+    "question": "Would you rather try the 'reverse cowgirl' position for 30 minutes OR 'lotus' position for 30 minutes?",
+    "optionA": { "text": "Reverse Cowgirl", "percentage": 58 },
+    "optionB": { "text": "Lotus", "percentage": 42 },
+    "category": "adult"
+  },
+  {
+    "id": "a122",
+    "question": "Would you rather do it in the 'doggy' style on a kitchen counter OR 'missionary' with your legs in the air?",
+    "optionA": { "text": "Doggy/Counter", "percentage": 65 },
+    "optionB": { "text": "Missionary/Legs Up", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a123",
+    "question": "Would you rather have a partner who is into 'A-nal' play OR one who is into 'S-M'?",
+    "optionA": { "text": "A-nal Play", "percentage": 45 },
+    "optionB": { "text": "S-M Play", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a124",
+    "question": "Would you rather get caught by a 'security camera' in public OR by a 'police officer' while doing it in a car?",
+    "optionA": { "text": "Security Cam", "percentage": 75 },
+    "optionB": { "text": "Police Officer", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a125",
+    "question": "Would you rather have to use 'handcuffs' every time OR 'leather straps'?",
+    "optionA": { "text": "Handcuffs", "percentage": 62 },
+    "optionB": { "text": "Leather Straps", "percentage": 38 },
+    "category": "adult"
+  },
+  {
+    "id": "a126",
+    "question": "Would you rather your partner be a 'submissive pet' OR a 'stern teacher'?",
+    "optionA": { "text": "Pet", "percentage": 48 },
+    "optionB": { "text": "Teacher", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a127",
+    "question": "Would you rather date a 'stripper' OR a 'cam girl/boy'?",
+    "optionA": { "text": "Stripper", "percentage": 55 },
+    "optionB": { "text": "Cammer", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a128",
+    "question": "Would you rather do it in a 'public swimming pool' at night OR on a 'balcony' with a view of the city?",
+    "optionA": { "text": "Pool at Night", "percentage": 42 },
+    "optionB": { "text": "City Balcony", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a129",
+    "question": "Would you rather have a 'spit' fetish OR a 'light hair pulling' fetish?",
+    "optionA": { "text": "Spit", "percentage": 30 },
+    "optionB": { "text": "Hair Pulling", "percentage": 70 },
+    "category": "adult"
+  },
+  {
+    "id": "a130",
+    "question": "Would you rather do it while 'facetiming' a stranger OR while being 'watched' by a stranger through a window?",
+    "optionA": { "text": "Facetime Stranger", "percentage": 60 },
+    "optionB": { "text": "Window Watcher", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a131",
+    "question": "Would you rather have to 'beg' your partner for it every time OR have them 'beg' you?",
+    "optionA": { "text": "I Beg", "percentage": 48 },
+    "optionB": { "text": "They Beg", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a132",
+    "question": "Would you rather use 'vibrating underwear' in a restaurant OR while 'visiting family'?",
+    "optionA": { "text": "Restaurant", "percentage": 82 },
+    "optionB": { "text": "Family Visit", "percentage": 18 },
+    "category": "adult"
+  },
+  {
+    "id": "a133",
+    "question": "Would you rather have your partner be into 'dirty talk' that includes insults OR 'dirty talk' that includes begging?",
+    "optionA": { "text": "Insults", "percentage": 35 },
+    "optionB": { "text": "Begging", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a134",
+    "question": "Would you rather have a one-night stand with your 'best friend's parent' OR your 'ex's current partner'?",
+    "optionA": { "text": "Friend's Parent", "percentage": 25 },
+    "optionB": { "text": "Ex's Partner", "percentage": 75 },
+    "category": "adult"
+  },
+  {
+    "id": "a135",
+    "question": "Would you rather do it with 'light choking' OR with 'passionate biting'?",
+    "optionA": { "text": "Choking", "percentage": 45 },
+    "optionB": { "text": "Biting", "percentage": 55 },
+    "category": "adult"
+  },
+  {
+    "id": "a136",
+    "question": "Would you rather your partner have a 'massive' collection of 'dirty' magazines OR a 'massive' collection of 'dirty' toys?",
+    "optionA": { "text": "Magazines", "percentage": 20 },
+    "optionB": { "text": "Toys", "percentage": 80 },
+    "category": "adult"
+  },
+  {
+    "id": "a137",
+    "question": "Would you rather be caught 'pleasuring yourself' by your parents OR by your boss?",
+    "optionA": { "text": "Parents", "percentage": 35 },
+    "optionB": { "text": "Boss", "percentage": 65 },
+    "category": "adult"
+  },
+  {
+    "id": "a138",
+    "question": "Would you rather do it in the 'back seat' of a police car OR in the 'office' of your principal/dean?",
+    "optionA": { "text": "Police Car", "percentage": 52 },
+    "optionB": { "text": "Dean's Office", "percentage": 48 },
+    "category": "adult"
+  },
+  {
+    "id": "a139",
+    "question": "Would you rather have your partner be into 'roleplaying' as a cat/dog OR roleplaying as a robot?",
+    "optionA": { "text": "Cat/Dog", "percentage": 88 },
+    "optionB": { "text": "Robot", "percentage": 12 },
+    "category": "adult"
+  },
+  {
+    "id": "a140",
+    "question": "Would you rather have a partner who wants to stay 'active' for 24 hours straight OR only once every 24 days?",
+    "optionA": { "text": "24h Marathon", "percentage": 55 },
+    "optionB": { "text": "Once in 24 Days", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a141",
+    "question": "Would you rather have your partner's 'spicy' photo as your phone wallpaper OR have one as your laptop wallpaper?",
+    "optionA": { "text": "Phone", "percentage": 40 },
+    "optionB": { "text": "Laptop", "percentage": 60 },
+    "category": "adult"
+  },
+  {
+    "id": "a142",
+    "question": "Would you rather do it in 'zero gravity' (space) OR in a 'submarine' deep underwater?",
+    "optionA": { "text": "Zero-G", "percentage": 75 },
+    "optionB": { "text": "Submarine", "percentage": 25 },
+    "category": "adult"
+  },
+  {
+    "id": "a143",
+    "question": "Would you rather date someone who has a 'group session' fetish OR a 'watcher' fetish?",
+    "optionA": { "text": "Group Play", "percentage": 48 },
+    "optionB": { "text": "Watcher", "percentage": 52 },
+    "category": "adult"
+  },
+  {
+    "id": "a144",
+    "question": "Would you rather have your partner 'tie you up' OR you 'tie them up'?",
+    "optionA": { "text": "Be Tied Up", "percentage": 50 },
+    "optionB": { "text": "Tie Them Up", "percentage": 50 },
+    "category": "adult"
+  },
+  {
+    "id": "a145",
+    "question": "Would you rather do it in a 'church' OR in a 'graveyard'?",
+    "optionA": { "text": "Church", "percentage": 55 },
+    "optionB": { "text": "Graveyard", "percentage": 45 },
+    "category": "adult"
+  },
+  {
+    "id": "a146",
+    "question": "Would you rather have your partner be a 'submissive s-lave' OR a 'dominant master'?",
+    "optionA": { "text": "S-lave", "percentage": 42 },
+    "optionB": { "text": "Master", "percentage": 58 },
+    "category": "adult"
+  },
+  {
+    "id": "a147",
+    "question": "Would you rather have to use 'hot oil' every time OR 'ice cubes' every time?",
+    "optionA": { "text": "Hot Oil", "percentage": 65 },
+    "optionB": { "text": "Ice Cubes", "percentage": 35 },
+    "category": "adult"
+  },
+  {
+    "id": "a148",
+    "question": "Would you rather have your partner MOAN too loud OR SCREAM your name?",
+    "optionA": { "text": "Loud Moan", "percentage": 60 },
+    "optionB": { "text": "Scream Name", "percentage": 40 },
+    "category": "adult"
+  },
+  {
+    "id": "a149",
+    "question": "Would you rather do it with a 'stranger' you find attractive OR with an 'ex' you still find attractive?",
+    "optionA": { "text": "Attractive Stranger", "percentage": 72 },
+    "optionB": { "text": "Attractive Ex", "percentage": 28 },
+    "category": "adult"
+  },
+  {
+    "id": "a150",
+    "question": "Would you rather have your partner be into 'p-ee' play OR 'f-ood' play?",
+    "optionA": { "text": "P-ee Play", "percentage": 5 },
+    "optionB": { "text": "F-ood Play", "percentage": 95 },
+    "category": "adult"
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "d1",
+    "question": "Would you rather know exactly when you will die OR know exactly how you will die?",
+    "optionA": { "text": "When", "percentage": 31 },
+    "optionB": { "text": "How", "percentage": 69 },
+    "category": "deep"
+  },
+  {
+    "id": "d2",
+    "question": "Would you rather be rich but lonely OR poor but loved?",
+    "optionA": { "text": "Rich but lonely", "percentage": 22 },
+    "optionB": { "text": "Poor but loved", "percentage": 78 },
+    "category": "deep"
+  },
+  {
+    "id": "d3",
+    "question": "Would you rather live forever but never find love or live for 40 years and find your soulmate?",
+    "optionA": { "text": "Live forever", "percentage": 45 },
+    "optionB": { "text": "Soulmate", "percentage": 55 },
+    "category": "deep"
+  },
+  {
+    "id": "d5",
+    "question": "Would you rather know the date of your death or the cause of your death?",
+    "optionA": { "text": "Know the Date", "percentage": 42 },
+    "optionB": { "text": "Know the Cause", "percentage": 58 },
+    "category": "deep"
+  },
+  {
+    "id": "d6",
+    "question": "Would you rather live in a utopia as a normal person or in a dystopia as the ruler?",
+    "optionA": { "text": "Utopia / Normal", "percentage": 75 },
+    "optionB": { "text": "Dystopia / Ruler", "percentage": 25 },
+    "category": "deep"
+  },
+  {
+    "id": "d7",
+    "question": "Would you rather be forgotten but do something great for humanity or be famous forever but for something you didn't actually do?",
+    "optionA": { "text": "Forgotten/Great", "percentage": 60 },
+    "optionB": { "text": "Famous/Fraud", "percentage": 40 },
+    "category": "deep"
+  },
+  {
+    "id": "d8",
+    "question": "Would you rather have 10 years of perfect health and happiness then die, or live to 100 but with constant struggles?",
+    "optionA": { "text": "10 Perfect Years", "percentage": 48 },
+    "optionB": { "text": "100 Hard Years", "percentage": 52 },
+    "category": "deep"
+  },
+  {
+    "id": "d9",
+    "question": "Would you rather travel 100 years into the past or 100 years into the future?",
+    "optionA": { "text": "100 Years Past", "percentage": 30 },
+    "optionB": { "text": "100 Years Future", "percentage": 70 },
+    "category": "deep"
+  },
+  {
+    "id": "d10",
+    "question": "Would you rather always say exactly what's on your mind or never be able to speak again?",
+    "optionA": { "text": "Total Honesty", "percentage": 65 },
+    "optionB": { "text": "Permanent Silence", "percentage": 35 },
+    "category": "deep"
+  },
+  {
+    "id": "d11",
+    "question": "Would you rather know exactly how you will die OR exactly when you will die?",
+    "optionA": { "text": "How", "percentage": 38 },
+    "optionB": { "text": "When", "percentage": 62 },
+    "category": "deep"
+  },
+  {
+    "id": "d12",
+    "question": "Would you rather be able to undo any mistake you've ever made OR be able to see 5 minutes into the future?",
+    "optionA": { "text": "Undo Mistakes", "percentage": 75 },
+    "optionB": { "text": "Future Sight", "percentage": 25 },
+    "category": "deep"
+  },
+  {
+    "id": "d13",
+    "question": "Would you rather live one life that lasts 1,000 years OR ten lives that last 100 years each?",
+    "optionA": { "text": "1,000 year life", "percentage": 30 },
+    "optionB": { "text": "10 x 100 lives", "percentage": 70 },
+    "category": "deep"
+  },
+  {
+    "id": "d14",
+    "question": "Would you rather know the absolute truth even if it destroys your happiness OR live in a blissful, perfect lie?",
+    "optionA": { "text": "Know Truth", "percentage": 42 },
+    "optionB": { "text": "Live Lie", "percentage": 58 },
+    "category": "deep"
+  },
+  {
+    "id": "d15",
+    "question": "Would you rather be remembered as a hero for someone else's actions OR be forgotten while you secretly save the world?",
+    "optionA": { "text": "Famous Fraud", "percentage": 25 },
+    "optionB": { "text": "Secret Hero", "percentage": 75 },
+    "category": "deep"
+  },
+  {
+    "id": "d16",
+    "question": "Would you rather be able to feel the emotions of every person you touch OR never be able to feel any emotions yourself?",
+    "optionA": { "text": "Empath", "percentage": 48 },
+    "optionB": { "text": "No Emotions", "percentage": 52 },
+    "category": "deep"
+  },
+  {
+    "id": "d17",
+    "question": "Would you rather live in a society where everyone is happy but no one is free OR where everyone is free but everyone is miserable?",
+    "optionA": { "text": "Happy/Unfree", "percentage": 35 },
+    "optionB": { "text": "Free/Miserable", "percentage": 65 },
+    "category": "deep"
+  },
+  {
+    "id": "d18",
+    "question": "Would you rather have $10 million today OR have the ability to redo the last 10 years of your life with your current knowledge?",
+    "optionA": { "text": "$10 Million", "percentage": 55 },
+    "optionB": { "text": "Redo 10 Years", "percentage": 45 },
+    "category": "deep"
+  },
+  {
+    "id": "d19",
+    "question": "Would you rather be the last person on Earth OR be the first person to settle on a desolate planet with no way back?",
+    "optionA": { "text": "Last on Earth", "percentage": 30 },
+    "optionB": { "text": "First Settler", "percentage": 70 },
+    "category": "deep"
+  },
+  {
+    "id": "d20",
+    "question": "Would you rather have a life filled with temporary pleasures but no meaning OR a life filled with suffering that ultimately leads to something great?",
+    "optionA": { "text": "Pleasure/Empty", "percentage": 40 },
+    "optionB": { "text": "Suffering/Great", "percentage": 60 },
+    "category": "deep"
+  },
+  {
+    "id": "d21",
+    "question": "Would you rather know the secrets of the universe but be unable to share them OR know nothing but be able to learn everything alongside others?",
+    "optionA": { "text": "Secrets Alone", "percentage": 45 },
+    "optionB": { "text": "Learn Together", "percentage": 55 },
+    "category": "deep"
+  },
+  {
+    "id": "d22",
+    "question": "Would you rather be able to speak to the dead OR be able to communicate with your future self?",
+    "optionA": { "text": "Speak to Dead", "percentage": 48 },
+    "optionB": { "text": "Speak to Future", "percentage": 52 },
+    "category": "deep"
+  },
+  {
+    "id": "d23",
+    "question": "Would you rather have a world with no war but no art OR a world with constant conflict but legendary masterpieces?",
+    "optionA": { "text": "Peace/No Art", "percentage": 70 },
+    "optionB": { "text": "War/Great Art", "percentage": 30 },
+    "category": "deep"
+  },
+  {
+    "id": "d24",
+    "question": "Would you rather be the person who discovers the cure for all diseases OR the person who establishes world peace?",
+    "optionA": { "text": "Cure All", "percentage": 55 },
+    "optionB": { "text": "World Peace", "percentage": 45 },
+    "category": "deep"
+  },
+  {
+    "id": "d25",
+    "question": "Would you rather know the answer to every question but be unable to prove it OR know nothing but be able to learn anything?",
+    "optionA": { "text": "Know Everything", "percentage": 42 },
+    "optionB": { "text": "Learn Anything", "percentage": 58 },
+    "category": "deep"
+  },
+  {
+    "id": "d26",
+    "question": "Would you rather live forever in a simulation OR live one normal life in reality?",
+    "optionA": { "text": "Infinite Simulation", "percentage": 35 },
+    "optionB": { "text": "Real Life", "percentage": 65 },
+    "category": "deep"
+  },
+  {
+    "id": "d27",
+    "question": "Would you rather be able to fix one major event in your past OR get a glimpse into your life 50 years from now?",
+    "optionA": { "text": "Fix Past", "percentage": 61 },
+    "optionB": { "text": "Future Glimpse", "percentage": 39 },
+    "category": "deep"
+  },
+  {
+    "id": "d28",
+    "question": "Would you rather have the ability to feel everyone's pain OR the ability to feel everyone's joy?",
+    "optionA": { "text": "Feel Pain", "percentage": 10 },
+    "optionB": { "text": "Feel Joy", "percentage": 90 },
+    "category": "deep"
+  },
+  {
+    "id": "d29",
+    "question": "Would you rather be able to speak all languages but never be able to read OR be able to read all languages but never be able to speak?",
+    "optionA": { "text": "Speak/No Read", "percentage": 48 },
+    "optionB": { "text": "Read/No Speak", "percentage": 52 },
+    "category": "deep"
+  },
+  {
+    "id": "d30",
+    "question": "Would you rather have a life of absolute security but no excitement OR absolute excitement but no security?",
+    "optionA": { "text": "Security", "percentage": 55 },
+    "optionB": { "text": "Excitement", "percentage": 45 },
+    "category": "deep"
+  }
+]

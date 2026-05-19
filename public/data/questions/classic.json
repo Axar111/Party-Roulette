@@ -1,0 +1,345 @@
+[
+  {
+    "id": "c1",
+    "question": "Would you rather have the ability to see 10 minutes into your own future OR 10 minutes into the future of anyone else?",
+    "optionA": { "text": "See my own future", "percentage": 45 },
+    "optionB": { "text": "See others' future", "percentage": 55 },
+    "category": "classic"
+  },
+  {
+    "id": "c2",
+    "question": "Would you rather always have to skip everywhere you go OR always have to run everywhere you go?",
+    "optionA": { "text": "Skip everywhere", "percentage": 62 },
+    "optionB": { "text": "Run everywhere", "percentage": 38 },
+    "category": "classic"
+  },
+  {
+    "id": "c3",
+    "question": "Would you rather be able to speak all languages OR be able to speak to animals?",
+    "optionA": { "text": "Speak all languages", "percentage": 58 },
+    "optionB": { "text": "Speak to animals", "percentage": 42 },
+    "category": "classic"
+  },
+  {
+    "id": "c4",
+    "question": "Would you rather live without music or live without television?",
+    "optionA": { "text": "No music", "percentage": 20 },
+    "optionB": { "text": "No TV", "percentage": 80 },
+    "category": "classic"
+  },
+  {
+    "id": "c5",
+    "question": "Would you rather be able to fly but only at walking speed or be able to run at 100mph but only in short bursts?",
+    "optionA": { "text": "Slow flying", "percentage": 48 },
+    "optionB": { "text": "Fast running", "percentage": 52 },
+    "category": "classic"
+  },
+  {
+    "id": "c6",
+    "question": "Would you rather always be 15 minutes late or always be 45 minutes early?",
+    "optionA": { "text": "15 mins late", "percentage": 30 },
+    "optionB": { "text": "45 mins early", "percentage": 70 },
+    "category": "classic"
+  },
+  {
+    "id": "c7",
+    "question": "Would you rather have a permanent case of the hiccups or always feel like you have to sneeze but never do?",
+    "optionA": { "text": "Hiccups", "percentage": 40 },
+    "optionB": { "text": "Stuck sneeze", "percentage": 60 },
+    "category": "classic"
+  },
+  {
+    "id": "c8",
+    "question": "Would you rather be able to teleport anywhere or be able to read minds?",
+    "optionA": { "text": "Teleport", "percentage": 65 },
+    "optionB": { "text": "Read minds", "percentage": 35 },
+    "category": "classic"
+  },
+  {
+    "id": "c9",
+    "question": "Would you rather be an unknown superhero or a famous villain?",
+    "optionA": { "text": "Unknown hero", "percentage": 72 },
+    "optionB": { "text": "Famous villain", "percentage": 28 },
+    "category": "classic"
+  },
+  {
+    "id": "c11",
+    "question": "Would you rather have a permanent personal theme song that plays whenever you enter a room or be able to see everyone's 'mood' above their heads?",
+    "optionA": { "text": "Theme Song", "percentage": 45 },
+    "optionB": { "text": "Mood Vision", "percentage": 55 },
+    "category": "classic"
+  },
+  {
+    "id": "c12",
+    "question": "Would you rather have the ability to talk to land animals or the ability to breathe underwater and talk to sea creatures?",
+    "optionA": { "text": "Land Animals", "percentage": 52 },
+    "optionB": { "text": "Sea Creatures", "percentage": 48 },
+    "category": "classic"
+  },
+  {
+    "id": "c13",
+    "question": "Would you rather have a remote control that could rewind your life or one that could pause time?",
+    "optionA": { "text": "Rewind Life", "percentage": 30 },
+    "optionB": { "text": "Pause Time", "percentage": 70 },
+    "category": "classic"
+  },
+  {
+    "id": "c14",
+    "question": "Would you rather have to speak in rhyme for the rest of your life or have to sing everything you say?",
+    "optionA": { "text": "Speak in Rhyme", "percentage": 55 },
+    "optionB": { "text": "Sing Everything", "percentage": 45 },
+    "category": "classic"
+  },
+  {
+    "id": "c15",
+    "question": "Would you rather be able to master every musical instrument or be fluent in every spoken language?",
+    "optionA": { "text": "Instruments", "percentage": 40 },
+    "optionB": { "text": "Languages", "percentage": 60 },
+    "category": "classic"
+  },
+  {
+    "id": "c16",
+    "question": "Would you rather live in a world with no internet or a world with no air conditioning?",
+    "optionA": { "text": "No Internet", "percentage": 35 },
+    "optionB": { "text": "No A/C", "percentage": 65 },
+    "category": "classic"
+  },
+  {
+    "id": "c17",
+    "question": "Would you rather have a kitchen that populates with any food you want or a bathroom that perfectly grooms you every morning?",
+    "optionA": { "text": "Infinite Food", "percentage": 60 },
+    "optionB": { "text": "Auto Grooming", "percentage": 40 },
+    "category": "classic"
+  },
+  {
+    "id": "c18",
+    "question": "Would you rather have to eat every meal while standing up OR have to sleep on a floor mat every night?",
+    "optionA": { "text": "Eat Standing", "percentage": 42 },
+    "optionB": { "text": "Sleep on Mat", "percentage": 58 },
+    "category": "classic"
+  },
+  {
+    "id": "c19",
+    "question": "Would you rather have the ability to instantly teleport home OR instantly teleport to your workplace/school?",
+    "optionA": { "text": "Teleport Home", "percentage": 88 },
+    "optionB": { "text": "Teleport Work", "percentage": 12 },
+    "category": "classic"
+  },
+  {
+    "id": "c20",
+    "question": "Would you rather be able to control fire OR be able to control water?",
+    "optionA": { "text": "Control Fire", "percentage": 45 },
+    "optionB": { "text": "Control Water", "percentage": 55 },
+    "category": "classic"
+  },
+  {
+    "id": "c21",
+    "question": "Would you rather have a giant mansion in the middle of nowhere OR a tiny studio apartment in the heart of your favorite city?",
+    "optionA": { "text": "Remote Mansion", "percentage": 52 },
+    "optionB": { "text": "City Studio", "percentage": 48 },
+    "category": "classic"
+  },
+  {
+    "id": "c22",
+    "question": "Would you rather always have to wear professional business attire OR always have to wear pajamas?",
+    "optionA": { "text": "Business Attire", "percentage": 30 },
+    "optionB": { "text": "Pajamas", "percentage": 70 },
+    "category": "classic"
+  },
+  {
+    "id": "c23",
+    "question": "Would you rather be famous on the internet for something stupid OR be completely ignored while doing something heroic?",
+    "optionA": { "text": "Stupid Famous", "percentage": 25 },
+    "optionB": { "text": "Ignored Hero", "percentage": 75 },
+    "category": "classic"
+  },
+  {
+    "id": "c24",
+    "question": "Would you rather have a job that you love but pays very little OR a job you hate that pays millions?",
+    "optionA": { "text": "Love/Low Pay", "percentage": 40 },
+    "optionB": { "text": "Hate/Millions", "percentage": 60 },
+    "category": "classic"
+  },
+  {
+    "id": "c25",
+    "question": "Would you rather always have to wear a winter coat in the middle of summer OR a swimsuit in the middle of winter?",
+    "optionA": { "text": "Coat in Summer", "percentage": 38 },
+    "optionB": { "text": "Swimsuit in Winter", "percentage": 62 },
+    "category": "classic"
+  },
+  {
+    "id": "c26",
+    "question": "Would you rather have a permanent clown nose that honks when you're happy OR a tail that wags when you're excited?",
+    "optionA": { "text": "Honking Nose", "percentage": 45 },
+    "optionB": { "text": "Wagging Tail", "percentage": 55 },
+    "category": "classic"
+  },
+  {
+    "id": "c27",
+    "question": "Would you rather be able to pause time for 10 seconds every hour OR be able to rewind time by 10 seconds once a day?",
+    "optionA": { "text": "Pause hourly", "percentage": 70 },
+    "optionB": { "text": "Rewind daily", "percentage": 30 },
+    "category": "classic"
+  },
+  {
+    "id": "c28",
+    "question": "Would you rather always be the smartest person in a room full of idiots OR the dumbest person in a room full of geniuses?",
+    "optionA": { "text": "Smartest/Idiots", "percentage": 42 },
+    "optionB": { "text": "Dumbest/Geniuses", "percentage": 58 },
+    "category": "classic"
+  },
+  {
+    "id": "c29",
+    "question": "Would you rather have the ability to fly but only 3 feet off the ground OR be able to breathe underwater but only in a bathtub?",
+    "optionA": { "text": "Low Flying", "percentage": 75 },
+    "optionB": { "text": "Bathtub Breathing", "percentage": 25 },
+    "category": "classic"
+  },
+  {
+    "id": "c30",
+    "question": "Would you rather have a house that rotates 360 degrees every hour OR a house where every room is a different temperature?",
+    "optionA": { "text": "Rotating House", "percentage": 35 },
+    "optionB": { "text": "Variable Temp", "percentage": 65 },
+    "category": "classic"
+  },
+  {
+    "id": "c31",
+    "question": "Would you rather be able to talk to your younger self for 1 hour OR be able to talk to your future self (20 years from now) for 10 minutes?",
+    "optionA": { "text": "Younger Self", "percentage": 55 },
+    "optionB": { "text": "Future Self", "percentage": 45 },
+    "category": "classic"
+  },
+  {
+    "id": "c32",
+    "question": "Would you rather have the ability to make any object talk OR have the ability to turn invisible but only when you're screaming?",
+    "optionA": { "text": "Talking Objects", "percentage": 82 },
+    "optionB": { "text": "Invisible Screaming", "percentage": 18 },
+    "category": "classic"
+  },
+  {
+    "id": "c33",
+    "question": "Would you rather have to eat a bowl of spiders OR walk across a mile of hot coals?",
+    "optionA": { "text": "Eat Spiders", "percentage": 15 },
+    "optionB": { "text": "Hot Coals", "percentage": 85 },
+    "category": "classic"
+  },
+  {
+    "id": "c34",
+    "question": "Would you rather have a head the size of a tennis ball OR a head the size of a watermelon?",
+    "optionA": { "text": "Tennis Ball", "percentage": 40 },
+    "optionB": { "text": "Watermelon", "percentage": 60 },
+    "category": "classic"
+  },
+  {
+    "id": "c35",
+    "question": "Would you rather find $100 on the street every week OR find $10,000 once a year?",
+    "optionA": { "text": "$100 Weekly", "percentage": 65 },
+    "optionB": { "$10,000 Yearly": 35 },
+    "category": "classic"
+  },
+  {
+    "id": "c36",
+    "question": "Would you rather have a personal chef who cooks all your meals OR a personal trainer who takes care of all your fitness?",
+    "optionA": { "text": "Personal Chef", "percentage": 72 },
+    "optionB": { "text": "Personal Trainer", "percentage": 28 },
+    "category": "classic"
+  },
+  {
+    "id": "c37",
+    "question": "Would you rather have a pet dragon OR a pet unicorn?",
+    "optionA": { "text": "Dragon", "percentage": 68 },
+    "optionB": { "text": "Unicorn", "percentage": 32 },
+    "category": "classic"
+  },
+  {
+    "id": "c38",
+    "question": "Would you rather be the first person to discover a new planet OR the first person to travel through time?",
+    "optionA": { "text": "Discover Planet", "percentage": 45 },
+    "optionB": { "text": "Time Travel", "percentage": 55 },
+    "category": "classic"
+  },
+  {
+    "id": "c39",
+    "question": "Would you rather be able to change your hair color at will OR your eye color at will?",
+    "optionA": { "text": "Hair Color", "percentage": 62 },
+    "optionB": { "text": "Eye Color", "percentage": 38 },
+    "category": "classic"
+  },
+  {
+    "id": "c40",
+    "question": "Would you rather always be 10 minutes late but look perfect OR 10 minutes early but look like a mess?",
+    "optionA": { "text": "Late/Perfect", "percentage": 48 },
+    "optionB": { "text": "Early/Mess", "percentage": 52 },
+    "category": "classic"
+  },
+  {
+    "id": "c41",
+    "question": "Would you rather have a magical fridge that never runs out of food OR a magical wallet that always has $20 in it?",
+    "optionA": { "text": "Magic Fridge", "percentage": 40 },
+    "optionB": { "text": "Magic Wallet", "percentage": 60 },
+    "category": "classic"
+  },
+  {
+    "id": "c42",
+    "question": "Would you rather live in a world where everyone can fly OR a world where everyone can swim like a fish?",
+    "optionA": { "text": "Everyone Flies", "percentage": 85 },
+    "optionB": { "text": "Everyone Swims", "percentage": 15 },
+    "category": "classic"
+  },
+  {
+    "id": "c43",
+    "question": "Would you rather have a tail that wags when happy OR ears that wiggle when excited?",
+    "optionA": { "text": "Wagging Tail", "percentage": 55 },
+    "optionB": { "text": "Wiggling Ears", "percentage": 45 },
+    "category": "classic"
+  },
+  {
+    "id": "c44",
+    "question": "Would you rather always have to wear socks with sandals OR always have to wear your shirt inside out?",
+    "optionA": { "text": "Socks/Sandals", "percentage": 42 },
+    "optionB": { "text": "Inside Out Shirt", "percentage": 58 },
+    "category": "classic"
+  },
+  {
+    "id": "c45",
+    "question": "Would you rather be able to jump over buildings OR be able to run on water?",
+    "optionA": { "text": "Jump Buildings", "percentage": 50 },
+    "optionB": { "text": "Run on Water", "percentage": 50 },
+    "category": "classic"
+  },
+  {
+    "id": "c46",
+    "question": "Would you rather have a life that is constantly recorded (vlog style) OR a life where you are completely anonymous?",
+    "optionA": { "text": "Recorded Life", "percentage": 25 },
+    "optionB": { "text": "Anonymous", "percentage": 75 },
+    "category": "classic"
+  },
+  {
+    "id": "c47",
+    "question": "Would you rather be able to talk to ghosts OR be able to see the history of any object you touch?",
+    "optionA": { "text": "Talk to Ghosts", "percentage": 42 },
+    "optionB": { "text": "Object History", "percentage": 58 },
+    "category": "classic"
+  },
+  {
+    "id": "c48",
+    "question": "Would you rather have the power to heal others but you feel their pain OR the power to teleport but only to places you've already been?",
+    "optionA": { "text": "Healing Pain", "percentage": 65 },
+    "optionB": { "text": "Limited Teleport", "percentage": 35 },
+    "category": "classic"
+  },
+  {
+    "id": "c49",
+    "question": "Would you rather live in a world where everything you draw becomes real OR everything you sing about comes true?",
+    "optionA": { "text": "Drawing Real", "percentage": 52 },
+    "optionB": { "text": "Singing True", "percentage": 48 },
+    "category": "classic"
+  },
+  {
+    "id": "c50",
+    "question": "Would you rather have a permanent personal assistant OR a personal chef?",
+    "optionA": { "text": "Personal Assistant", "percentage": 40 },
+    "optionB": { "text": "Personal Chef", "percentage": 60 },
+    "category": "classic"
+  }
+]

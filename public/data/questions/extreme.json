@@ -1,0 +1,205 @@
+[
+  {
+    "id": "e1",
+    "question": "Would you rather eat a bowl of live worms OR stay in a haunted house for a week alone?",
+    "optionA": { "text": "Live worms", "percentage": 12 },
+    "optionB": { "text": "Haunted house", "percentage": 88 },
+    "category": "extreme"
+  },
+  {
+    "id": "e2",
+    "question": "Would you rather jump into a pool of ice water or a pool of chocolate syrup?",
+    "optionA": { "text": "Ice water", "percentage": 45 },
+    "optionB": { "text": "Chocolate syrup", "percentage": 55 },
+    "category": "extreme"
+  },
+  {
+    "id": "e4",
+    "question": "Would you rather have to fight a polar bear or a great white shark (both in their natural habitats)?",
+    "optionA": { "text": "Polar Bear", "percentage": 30 },
+    "optionB": { "text": "White Shark", "percentage": 70 },
+    "category": "extreme"
+  },
+  {
+    "id": "e5",
+    "question": "Would you rather have all your physical pain tripled for a year or lose all your memories from the last 5 years?",
+    "optionA": { "text": "Triple Pain", "percentage": 10 },
+    "optionB": { "text": "Lose Memories", "percentage": 90 },
+    "category": "extreme"
+  },
+  {
+    "id": "e6",
+    "question": "Would you rather be stuck on a deserted island alone for 10 years or in a small room with your worst enemy for 2 years?",
+    "optionA": { "text": "Island Alone", "percentage": 58 },
+    "optionB": { "text": "Small Room / Enemy", "percentage": 42 },
+    "category": "extreme"
+  },
+  {
+    "id": "e7",
+    "question": "Would you rather always have to eat the worst thing you've ever tasted for every meal or always have to sleep on a bed of nails?",
+    "optionA": { "text": "Worst Food", "percentage": 40 },
+    "optionB": { "text": "Bed of Nails", "percentage": 60 },
+    "category": "extreme"
+  },
+  {
+    "id": "e8",
+    "question": "Would you rather have to cut off your own pinky finger or spend a year in a maximum security prison?",
+    "optionA": { "text": "Cut Pinky", "percentage": 35 },
+    "optionB": { "text": "1 Year Prison", "percentage": 65 },
+    "category": "extreme"
+  },
+  {
+    "id": "e9",
+    "question": "Would you rather lose the ability to speak or lose the ability to hear?",
+    "optionA": { "text": "No Speak", "percentage": 52 },
+    "optionB": { "text": "No Hear", "percentage": 48 },
+    "category": "extreme"
+  },
+  {
+    "id": "e10",
+    "question": "Would you rather always be 100 degrees (F) too hot or 40 degrees too cold for the rest of your life?",
+    "optionA": { "text": "Too Hot", "percentage": 38 },
+    "optionB": { "text": "Too Cold", "percentage": 62 },
+    "category": "extreme"
+  },
+  {
+    "id": "e11",
+    "question": "Would you rather have to eat a live cockroach OR have to spend a night in a room full of non-poisonous snakes?",
+    "optionA": { "text": "Eat Cockroach", "percentage": 15 },
+    "optionB": { "text": "Snake Room", "percentage": 85 },
+    "category": "extreme"
+  },
+  {
+    "id": "e12",
+    "question": "Would you rather go through a month with no internet OR a month with no shower?",
+    "optionA": { "text": "No Internet", "percentage": 78 },
+    "optionB": { "text": "No Shower", "percentage": 22 },
+    "category": "extreme"
+  },
+  {
+    "id": "e13",
+    "question": "Would you rather travel to the center of the earth OR travel to the edge of the galaxy?",
+    "optionA": { "text": "Center of Earth", "percentage": 28 },
+    "optionB": { "text": "Edge of Galaxy", "percentage": 72 },
+    "category": "extreme"
+  },
+  {
+    "id": "e14",
+    "question": "Would you rather have to eat a bucket of raw fish eyes OR a bucket of cooked cow brains?",
+    "optionA": { "text": "Fish Eyes", "percentage": 48 },
+    "optionB": { "text": "Cow Brains", "percentage": 52 },
+    "category": "extreme"
+  },
+  {
+    "id": "e15",
+    "question": "Would you rather spend a week in a pitch-black cave with 1,000 bats OR a week in a locked room with 100 tarantulas?",
+    "optionA": { "text": "Cave / Bats", "percentage": 75 },
+    "optionB": { "text": "Room / Spiders", "percentage": 25 },
+    "category": "extreme"
+  },
+  {
+    "id": "e16",
+    "question": "Would you rather have all your teeth fall out permanently OR have all your hair fall out permanently?",
+    "optionA": { "text": "No Teeth", "percentage": 30 },
+    "optionB": { "text": "No Hair", "percentage": 70 },
+    "category": "extreme"
+  },
+  {
+    "id": "e17",
+    "question": "Would you rather lose the ability to feel pain OR the ability to feel pleasure?",
+    "optionA": { "text": "No Pain", "percentage": 82 },
+    "optionB": { "text": "No Pleasure", "percentage": 18 },
+    "category": "extreme"
+  },
+  {
+    "id": "e18",
+    "question": "Would you rather have to jump into a pit of non-venomous snakes OR a pit of non-venomous scorpions?",
+    "optionA": { "text": "Snakes", "percentage": 65 },
+    "optionB": { "text": "Scorpions", "percentage": 35 },
+    "category": "extreme"
+  },
+  {
+    "id": "e19",
+    "question": "Would you rather have to spend a year in solitary confinement OR a year in a crowded, dangerous prison?",
+    "optionA": { "text": "Solitary", "percentage": 42 },
+    "optionB": { "text": "Dangerous Room", "percentage": 58 },
+    "category": "extreme"
+  },
+  {
+    "id": "e20",
+    "question": "Would you rather be able to save yourself from a natural disaster OR save 50 strangers but you perish?",
+    "optionA": { "text": "Save Self", "percentage": 35 },
+    "optionB": { "text": "Sacrifice", "percentage": 65 },
+    "category": "extreme"
+  },
+  {
+    "id": "e21",
+    "question": "Would you rather have to fight a wolf with your bare hands OR a crocodile in a shallow pool with a long stick?",
+    "optionA": { "text": "Wolf", "percentage": 55 },
+    "optionB": { "text": "Crocodile", "percentage": 45 },
+    "category": "extreme"
+  },
+  {
+    "id": "e22",
+    "question": "Would you rather have to go through life with a permanent, painful itch you can't scratch OR a permanent, painful cramp in your leg?",
+    "optionA": { "text": "Permanent Itch", "percentage": 60 },
+    "optionB": { "text": "Permanent Cramp", "percentage": 40 },
+    "category": "extreme"
+  },
+  {
+    "id": "e23",
+    "question": "Would you rather have to eat a whole raw onion every morning OR a whole raw garlic bulb every night?",
+    "optionA": { "text": "Morning Onion", "percentage": 38 },
+    "optionB": { "text": "Night Garlic", "percentage": 62 },
+    "category": "extreme"
+  },
+  {
+    "id": "e24",
+    "question": "Would you rather spend a month in a dark room OR a month in a room where the lights never turn off?",
+    "optionA": { "text": "Dark Room", "percentage": 52 },
+    "optionB": { "text": "Bright Room", "percentage": 48 },
+    "category": "extreme"
+  },
+  {
+    "id": "e25",
+    "question": "Would you rather cross a tightrope across the Grand Canyon OR swim across a bay full of sharks?",
+    "optionA": { "text": "Tightrope", "percentage": 45 },
+    "optionB": { "text": "Shark Swim", "percentage": 55 },
+    "category": "extreme"
+  },
+  {
+    "id": "e26",
+    "question": "Would you rather have to fight a bear with a sword OR a lion with a shield?",
+    "optionA": { "text": "Bear with Sword", "percentage": 58 },
+    "optionB": { "text": "Lion with Shield", "percentage": 42 },
+    "category": "extreme"
+  },
+  {
+    "id": "e27",
+    "question": "Would you rather have all your physical sensations amplified by 10 or damped by 10?",
+    "optionA": { "text": "Amplified", "percentage": 25 },
+    "optionB": { "text": "Damped", "percentage": 75 },
+    "category": "extreme"
+  },
+  {
+    "id": "e28",
+    "question": "Would you rather be stuck in a lift for 24 hours OR be stuck in a small room for 48 hours?",
+    "optionA": { "text": "Lift 24h", "percentage": 48 },
+    "optionB": { "text": "Room 48h", "percentage": 52 },
+    "category": "extreme"
+  },
+  {
+    "id": "e29",
+    "question": "Would you rather have to eat only dog food for a month OR only baby food for a month?",
+    "optionA": { "text": "Dog Food", "percentage": 10 },
+    "optionB": { "text": "Baby Food", "percentage": 90 },
+    "category": "extreme"
+  },
+  {
+    "id": "e30",
+    "question": "Would you rather travel to the edge of the universe OR to the center of the Earth?",
+    "optionA": { "text": "Universe Edge", "percentage": 70 },
+    "optionB": { "text": "Earth Center", "percentage": 30 },
+    "category": "extreme"
+  }
+]
